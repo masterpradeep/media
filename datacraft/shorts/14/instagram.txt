@@ -1,0 +1,11 @@
+I typed cat, and a cat came. 🐱
+
+What does the command cat do?
+A: it calls a cat
+B: it shows what is inside a file
+
+Which command should Gaju type next? 👇
+
+This is 20 seconds of a 5-minute film: "HDFS Commands Tutorial: ls, put, get, rm typed for real (Ep 9a)". It is on YouTube, channel DataCraft, link in bio. One new short here every day, so follow to catch the next one.
+
+#hadoop #hdfs #linux #bigdata #learndata #datacraft #dataengineer #dataengineering

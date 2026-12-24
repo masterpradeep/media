@@ -1,0 +1,10 @@
+So much work! Gaju grew, and now the stall is flat. 🐘
+
+A: one giant Gaju (vertical scaling, one bigger machine)
+B: five small Gajus (horizontal scaling, more machines)
+
+Would you like one giant friend, or five small ones? 👇
+
+This is 20 seconds of a 5-minute film: "Vertical vs Horizontal Scaling: giraffe or crocodile? (Ep 8a)". It is on YouTube, channel DataCraft, link in bio. One new short here every day, so follow to catch the next one.
+
+#scaling #dataengineering #systemdesign #bigdata #learndata #datacraft #dataengineer

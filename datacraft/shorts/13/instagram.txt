@@ -1,0 +1,12 @@
+Page 3 is lost between 1,000 stalls. Who do you ask? 👵
+
+A: every stall
+B: Nani, she has the list
+
+In Hadoop, Nani is the NameNode: it knows where every piece of a file is.
+
+Who knows everything in your family? 👇
+
+This is 20 seconds of a 5-minute film: "What is the NameNode in HDFS? Nani knows everything (Ep 9)". It is on YouTube, channel DataCraft, link in bio. One new short here every day, so follow to catch the next one.
+
+#hadoop #hdfs #dataengineering #bigdata #learndata #datacraft #dataengineer

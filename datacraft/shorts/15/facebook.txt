@@ -1,0 +1,15 @@
+The boss is asleep, and everybody waits. 😴
+
+Who takes over?
+A: Gaju
+B: her sister, who listened all the time
+
+One works, one is ready: that is high availability.
+
+Who takes over when you fall asleep? 👇
+
+Full film (5 min): NameNode High Availability: what if Nani falls asleep? (Ep 10)
+https://www.youtube.com/watch?v=hrNoTqBdSAg
+70 films like this, free, on the DataCraft channel. Subscribe: https://www.youtube.com/@DataCraftingByPradeep
+
+#hadoop #hdfs #dataengineering #bigdata #learndata #datacraft #dataengineer

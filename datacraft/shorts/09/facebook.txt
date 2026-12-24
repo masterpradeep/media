@@ -1,0 +1,12 @@
+1,000 orders, but only 10 are new. 😅
+
+A: copy all of them (full load)
+B: copy only what is new or changed (incremental load)
+
+What would you do tonight? A or B? 👇
+
+Full film (5 min): Full Load vs Incremental Load: copy it all every night? (Ep 7)
+https://www.youtube.com/watch?v=8lBAkJTxSSs
+70 films like this, free, on the DataCraft channel. Subscribe: https://www.youtube.com/@DataCraftingByPradeep
+
+#dataengineering #etl #bigdata #learndata #datacraft #dataengineer

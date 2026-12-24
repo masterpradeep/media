@@ -1,0 +1,12 @@
+Three workers at 100%. Gaju at 3%, because every samosa gets a name. 🐘
+
+Hadoop doesn't wait: it gives a copy of the slow task to another computer, and the first one to finish wins.
+In interviews, say: speculative execution.
+
+What is the name of samosa number four? 👇
+
+Full film (5 min): MapReduce Architecture step by step: mapper, shuffle, reducer (Ep 11a)
+https://www.youtube.com/watch?v=qqLf4ZtbdJo
+70 films like this, free, on the DataCraft channel. Subscribe: https://www.youtube.com/@DataCraftingByPradeep
+
+#mapreduce #hadoop #dataengineering #bigdata #learndata #datacraft #dataengineer

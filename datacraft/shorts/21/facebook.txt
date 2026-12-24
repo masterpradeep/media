@@ -1,0 +1,13 @@
+He says he works all year. We counted. 🐘
+
+Map writes a 1 for every word.
+Hadoop brings the same words together.
+Reduce adds them up: samosa 994, work 1.
+
+Which word comes most often in your diary? 👇
+
+Full film (5 min): MapReduce Word Count in the terminal: Hadoop Streaming demo (Ep 11b)
+https://www.youtube.com/watch?v=UGtbbNNVPrQ
+70 films like this, free, on the DataCraft channel. Subscribe: https://www.youtube.com/@DataCraftingByPradeep
+
+#mapreduce #hadoop #python #bigdata #learndata #datacraft #dataengineer #dataengineering

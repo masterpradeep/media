@@ -1,0 +1,10 @@
+Nani forgot everything... 🧠
+
+Nine sweets in the photo. Three came. Five went. How many are left?
+The photo is the fsimage. The diary is the edits. That is how the NameNode gets its list back.
+
+Did you see who ate the five? Tell me the second 👇
+
+This is 20 seconds of a 5-minute film: "fsimage and edits: how the NameNode remembers everything (Ep 10a)". It is on YouTube, channel DataCraft, link in bio. One new short here every day, so follow to catch the next one.
+
+#hadoop #hdfs #bigdata #dataengineering #learndata #datacraft #dataengineer

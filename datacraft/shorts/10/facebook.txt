@@ -1,0 +1,14 @@
+One step is broken. Can you find it? 🔍
+
+A: the cart
+B: the washer
+C: the fryer
+
+A data pipeline moves data step by step. If one step stops, the next ones wait.
+And who has the wheel? 👇
+
+Full film (5 min): What is a Data Pipeline? From the field to the plate (Ep 7a)
+https://www.youtube.com/watch?v=g1m1c32xbo4
+70 films like this, free, on the DataCraft channel. Subscribe: https://www.youtube.com/@DataCraftingByPradeep
+
+#datapipeline #dataengineering #bigdata #learndata #datacraft #dataengineer

@@ -1,0 +1,12 @@
+A goat ate my number! 🐐
+
+4 + ? = 9. Did you find it before the time was up?
+You brought lost data back without a copy. That is erasure coding.
+
+What should we call the goat? 👇
+
+Full film (5 min): Hadoop 3 Erasure Coding: lose 3 copies, keep everything (Ep 10c)
+https://www.youtube.com/watch?v=xRydiP0vBMM
+70 films like this, free, on the DataCraft channel. Subscribe: https://www.youtube.com/@DataCraftingByPradeep
+
+#hadoop #erasurecoding #bigdata #dataengineering #learndata #datacraft #dataengineer

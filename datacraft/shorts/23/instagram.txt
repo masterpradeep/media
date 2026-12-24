@@ -1,0 +1,11 @@
+Both bosses left, and everybody stopped. 🛑
+
+The one with the keys is the cluster manager: it gives the computers.
+The one with the plan is the driver: it sends out every task, so it must stay until the end.
+And no, Gaju, it does not drive a bus. 🚌
+
+A or B: what did you say? 👇
+
+This is 20 seconds of a 5-minute film: "Spark Architecture explained: driver, executors, cluster manager (Ep 13)". It is on YouTube, channel DataCraft, link in bio. One new short here every day, so follow to catch the next one.
+
+#apachespark #sparkdriver #dataengineering #bigdata #learndata #datacraft #dataengineer
