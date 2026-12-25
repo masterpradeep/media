@@ -1,0 +1,15 @@
+1
+00:00:00,100 --> 00:00:03,141
+Gaju: All aboard! The DataCraft Express!
+
+2
+00:00:03,181 --> 00:00:08,849
+Twenty eight videos are up already. Seventy three more are coming, until May.
+
+3
+00:00:09,269 --> 00:00:18,130
+Gaju: Spark, Kafka for real-time data, warehouse, Iceberg, two real projects, and interview questions with answers!
+
+4
+00:00:18,250 --> 00:00:20,981
+Gaju: Subscribe, or you miss the train!

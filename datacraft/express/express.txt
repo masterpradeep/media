@@ -1,0 +1,17 @@
+THE DATACRAFT EXPRESS (launch video, 24 s)
+
+LinkedIn / Facebook post:
+All aboard the DataCraft Express.
+28 videos are up. 73 more are coming, until May: Spark, Kafka for real-time data, Data Warehouse, Hive, Iceberg, Delta, Hudi, two real projects you build end to end, and 13 interview videos with questions and answers.
+101 free videos on one channel, in plain words, with Paddy and Gaju.
+New video every Monday, Wednesday and Friday, 6:30 pm India. One 20-second short every morning.
+Subscribe so you don't miss any: https://www.youtube.com/@DataCraftingByPradeep
+#dataengineering #bigdata #spark #kafka #hadoop #datawarehouse #iceberg #learndata #datacraft
+
+Instagram caption:
+All aboard the DataCraft Express! 28 videos up, 73 more coming until May: Spark, Kafka for real-time data, warehouse, Iceberg, two real projects, and 13 interview videos with answers. New video Mon, Wed, Fri, 6:30 pm India. Link in bio.
+#dataengineering #bigdata #spark #kafka #hadoop #learndata #datacraft #dataengineer #datawarehouse #iceberg
+
+YouTube (as a Short, or a community post with the wide video):
+Title: The DataCraft Express: 101 free data engineering videos, until May
+Description: 28 videos are up. 73 more are coming until May, every Monday, Wednesday and Friday at 6:30 pm India: Spark, Kafka for real-time data, Data Warehouse, Hive, Iceberg, Delta, Hudi, interview prep, and two real projects. Subscribe so you don't miss any.
